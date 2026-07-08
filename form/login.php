@@ -13,7 +13,10 @@ if($_SERVER["REQUEST_METHOD"] == "POST")
         $result = $conn->query($sql);
 
         if($result -> num_rows > 0){
-            echo "<h2>Login Successful!</h2>";
+            $_SESSION['email'] = $email;
+
+            header("Location: dashboard.php");
+            exit();
         }
         else{
             echo "<h2>Invalid email or password!</h2>";
@@ -64,6 +67,14 @@ if($_SERVER["REQUEST_METHOD"] == "POST")
         border: none;
         transition: 0.5s;
         }
+        a{
+            text-decoration: none;
+            color: rgb(144, 144, 144);
+        }
+        a:hover{
+            color: black;
+            margin-top: 3px;
+        }
     </style>
 </head>
 <body>
@@ -73,6 +84,8 @@ if($_SERVER["REQUEST_METHOD"] == "POST")
             <label>Email: </label><br><input type="email" name="email" id="email" placeholder="Email" required><br><br>
             <label>Password: </label><br><input type="password" name="password" id="password" placeholder="Password"><br><br>
             <button type="submit" value="Login">Submit</button>
+            <br>
+            <a href="index.php">Register</a>
         </form>
     </section>
 </body>

@@ -4,7 +4,66 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="style.css">
+    <style>
+        body{
+            font-family: sans-serif;
+            font-size: 150%;
+            text-align: center;
+            background-color: rgb(204, 204, 204);
+            height: 1300px
+        }
+        input{
+            height: 25px;
+            width: 200px;
+            border-radius: 10px;
+            box-shadow: black 5px 5px 15px;
+            transition: 0.5s;
+        }
+        #gender{
+            width: 15px;
+            height: 15px;
+            box-shadow: none;
+        }
+        select{
+            height: 40px;
+            width: 100px;
+        }
+        input:hover{
+            transform: scale(1.05);
+            transition: 0.5s;
+        }
+        button{
+            background-color: rgb(0, 140, 255);
+            color: white;
+            width: 100px;
+            height: 50px;
+            border-radius: 50px;
+            border: none;
+            transition: 0.5s;
+        }
+        button:hover{
+            transform: scale(1.05);
+            transition: 0.5s;
+        }
+        #s1{
+            width: 500px;
+            height: 1200px;
+            margin: auto;
+            background-color: rgb(255, 255, 255);
+            border-radius: 100px;
+            padding-top: 50px;
+            padding-bottom: 50px;
+            box-shadow: rgb(0, 0, 0) 1px 20px 20px;
+        }
+        a{
+            text-decoration: none;
+            color: rgb(144, 144, 144);
+        }
+        a:hover{
+            color: black;
+            margin-top: 3px;
+        }
+    </style>
 </head>
 <body>
     <section id="s1">
@@ -31,6 +90,8 @@
             <label>Password: </label><br><input type="password" name="password" id="password"><br><br>
             <label>Confirm Password: </label><br><input type="password" name="confirm_passowrd" id="confirm_passowrd"><br><br>
             <button type="submit">Submit</button>
+            <br>
+            <a href="login.php">Login</a>
         <form>
     </section>
 </body>
