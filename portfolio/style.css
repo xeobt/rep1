@@ -47,7 +47,7 @@ button{
 }
 #s2{
     background-color: rgb(255, 255, 255);
-    height: 50px;
+    height: 200px;
     width: 100px;
     padding: 20px;
     margin-top: 25px;
@@ -70,4 +70,12 @@ button{
     display: flex;
     height: 300px;
     width: 100%;
+}
+.skills{
+    background-color: rgb(255, 255, 255);
+    height: 125px;
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 50px;
+    box-shadow: rgb(169, 169, 169) 20px 20px 20px;
 }
