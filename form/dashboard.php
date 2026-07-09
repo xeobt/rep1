@@ -6,10 +6,16 @@
     <title>Document</title>
     <style>
         body{
+        dislay: flex;
         font-family: sans-serif;
         font-size: 150%;
         text-align: center;
-        background-color: rgb(204, 204, 204);
+        background-image: linear-gradient(to bottom right, #2A1AD8, #4E26E2, #7231EC, #953DF5, #B948FF);
+        background-repeat: no-repeat;
+        background-size: 100% 100%  ;
+        height: 100vh;
+        align-items: center;
+        justify-content: center;
         }
         #s1{
         width: 500px;

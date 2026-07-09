@@ -13,7 +13,7 @@
     $password = $_POST["password"];
 
     $sql = "INSERT INTO `students`
-    (`fullname`, `student_id`, `email`, `phone`, `dob`, `gender`, `department`, `semester`, `address`, `password`) 
+    (`fullname`, `student_id`, `email`, `phone`, `dob`, `gender`, `departament`, `semester`, `address`, `password`) 
     VALUES ('$fullname','$student_id','$email','$phone','$dob','$gender','$departament','$semester','$address','$password')";
 
     if($conn->query($sql)){

@@ -38,7 +38,8 @@ if($_SERVER["REQUEST_METHOD"] == "POST")
         font-size: 150%;
         text-align: center;
         background-color: rgb(204, 204, 204);
-        height: 1300px
+        height: 1300px;
+        background-image: linear-gradient(to bottom right, #2A1AD8, #4E26E2, #7231EC, #953DF5, #B948FF);
         }
         input{
         height: 30px;
@@ -85,7 +86,7 @@ if($_SERVER["REQUEST_METHOD"] == "POST")
             <label>Password: </label><br><input type="password" name="password" id="password" placeholder="Password"><br><br>
             <button type="submit" value="Login">Submit</button>
             <br>
-            <a href="index.php">Register</a>
+            <a href="index.php">Sign Up</a>
         </form>
     </section>
 </body>

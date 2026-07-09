@@ -10,7 +10,8 @@
             font-size: 150%;
             text-align: center;
             background-color: rgb(204, 204, 204);
-            height: 1300px
+            height: 1300px;
+            background-image: linear-gradient(to bottom right, #2A1AD8, #4E26E2, #7231EC, #953DF5, #B948FF);
         }
         input{
             height: 25px;
